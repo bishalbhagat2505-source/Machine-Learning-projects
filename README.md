@@ -1,2 +1,11 @@
-# Machine-Learning-projects
-My Machine Learning practice and projects using Python. Exploring different ML algorithms, data cleaning, EDA, data preprocessing, model training, and evaluation. A place to upload my work, practice new concepts, learn from mistakes, and improve my skills in Data Science.
+# Machine Learning Projects
+
+This repository holds my machine-learning practice notebooks.
+
+## Folders
+
+- Machine_Learning: regression and classification projects
+- Deep_Learning: neural-network and image-classification exercises
+- NLP: a text and word-embedding notebook
+
+Each project folder has a README with a short note about its notebook and data. Install the packages in requirements.txt before running a notebook. Run cells from top to bottom and check the paths match your project folder.

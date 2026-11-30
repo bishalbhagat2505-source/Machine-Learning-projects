@@ -1,0 +1,16 @@
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+scipy
+tensorflow
+pillow
+opencv-python
+mlxtend
+plotly
+xgboost
+nltk
+openpyxl
+jupyter
+ipykernel
