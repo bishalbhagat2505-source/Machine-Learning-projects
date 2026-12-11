@@ -4,7 +4,7 @@ Introductory neural networks and image-classification projects. Each folder cont
 
 | Project | Focus | Results |
 | --- | --- | --- |
-| [Neural-network basics](Deep_Learning/README.md) | Small supervised learning exercises | [Figure](Deep_Learning/Images/results_summary.svg) |
+| [Neural-network basics](Deep_Learning/Deep_Learning/README.md) | Small supervised learning exercises | [Figure](Deep_Learning/Deep_Learning/Images/results_summary.svg) |
 | [CIFAR-10 dense ANN baseline](Image_classifier_CNN/README.md) | Fully connected network on flattened images; this notebook does not implement a CNN | [Figure](Image_classifier_CNN/Images/results_summary.svg) |
 | [CIFAR-10 ANN vs CNN](cnn_cifar10_dataset/README.md) | Compare saved test evaluations | [Figure](cnn_cifar10_dataset/Images/results_summary.svg) |
 | [Flower classification](cnn_flower_image_classification_data_augmentations/README.md) | Baseline vs augmentation and dropout | [Figure](cnn_flower_image_classification_data_augmentations/Images/results_summary.svg) |

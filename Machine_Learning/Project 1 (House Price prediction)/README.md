@@ -30,3 +30,5 @@ This is a learning exercise. Check data quality and model results before using t
 
 Five ShuffleSplit scores average R² 0.8232 (range 0.7538–0.8737). Historical listings and outlier rules limit use.
 <!-- verified-results-end -->
+
+Standalone app repository: [Bangalore House Price Prediction on GitHub](https://github.com/bishalbhagat2505-source/Bangalore_House_price_prediction). It contains the beginner-friendly Streamlit app, trained model, data, notebook, and figures.
