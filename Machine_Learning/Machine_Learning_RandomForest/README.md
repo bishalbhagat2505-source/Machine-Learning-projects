@@ -16,3 +16,17 @@ Learn a random forest classification example.
 ## Note
 
 This is a learning exercise. Check data quality and model results before using them for real decisions.
+
+<!-- verified-results-start -->
+## Verified results
+
+![Results summary](Images/results_summary.svg)
+
+| Metric | Result | Context |
+| --- | ---: | --- |
+| Classification accuracy | 96.11% | 360 test records |
+| OOB score | 96.99% | Out-of-bag estimate |
+| Housing regression R² | 0.805 | California Housing · separate task |
+
+Separate classification and regression tasks. California Housing regression MAE is 0.328 and RMSE is 0.506.
+<!-- verified-results-end -->

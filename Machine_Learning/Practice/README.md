@@ -16,3 +16,17 @@ Practice regression and decision-tree classification.
 ## Note
 
 This is a learning exercise. Check data quality and model results before using them for real decisions.
+
+<!-- verified-results-start -->
+## Verified results
+
+![Results summary](Images/results_summary.svg)
+
+| Metric | Result | Context |
+| --- | ---: | --- |
+| Iris test accuracy | 100% | 30 held-out flowers |
+| Setosa correct | 10 / 10 | Saved confusion matrix |
+| Other two classes | 20 / 20 | One 30-row test split |
+
+One Iris decision-tree exercise among several. A perfect score on one small split does not guarantee new-data performance.
+<!-- verified-results-end -->

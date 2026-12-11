@@ -16,3 +16,17 @@ Estimate house prices using Bengaluru housing data.
 ## Note
 
 This is a learning exercise. Check data quality and model results before using them for real decisions.
+
+<!-- verified-results-start -->
+## Verified results
+
+![Results summary](Images/results_summary.svg)
+
+| Metric | Result | Context |
+| --- | ---: | --- |
+| Holdout R² | 0.8588 | 20% test split · 1,346 records |
+| Holdout MAE | ₹18.49 lakh | Average absolute error |
+| Holdout RMSE | ₹31.19 lakh | Larger errors weighted more |
+
+Five ShuffleSplit scores average R² 0.8232 (range 0.7538–0.8737). Historical listings and outlier rules limit use.
+<!-- verified-results-end -->

@@ -16,3 +16,17 @@ Practice logistic regression using student exam data.
 ## Note
 
 This is a learning exercise. Check data quality and model results before using them for real decisions.
+
+<!-- verified-results-start -->
+## Verified results
+
+![Results summary](Images/results_summary.svg)
+
+| Metric | Result | Context |
+| --- | ---: | --- |
+| Test accuracy | 94.00% | 2,000 held-out records |
+| Macro F1 | 0.94 | Balanced across both classes |
+| Train accuracy | 93.91% | Close to test accuracy |
+
+The split is balanced, but correlated scores do not establish why a student passes. Validate on new cohorts before use.
+<!-- verified-results-end -->
