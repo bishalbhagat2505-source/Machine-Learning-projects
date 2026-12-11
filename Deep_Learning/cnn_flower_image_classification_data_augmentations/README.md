@@ -16,3 +16,17 @@ Classify flower photos and demonstrate image augmentation.
 ## Note
 
 This is a learning exercise. Check data quality and model results before using them for real decisions.
+
+<!-- verified-results-start -->
+## Verified results
+
+![Results summary](Images/results_summary.svg)
+
+| Metric | Result | Context |
+| --- | ---: | --- |
+| Baseline test accuracy | 60.78% | Saved evaluation output |
+| After augmentation | 56.54% | Saved evaluation output |
+| Change | −4.25 pp | This saved run did not improve |
+
+The saved accuracy falls after augmentation and dropout; the earlier 73.74% claim disagrees with the evaluation output.
+<!-- verified-results-end -->

@@ -1,4 +1,4 @@
-# Image classifier CNN
+# CIFAR-10 Image Classification with a Dense ANN
 
 A short CNN image-classification exercise.
 
@@ -16,3 +16,17 @@ A short CNN image-classification exercise.
 ## Note
 
 This is a learning exercise. Check data quality and model results before using them for real decisions.
+
+<!-- verified-results-start -->
+## Verified results
+
+![Results summary](Images/results_summary.svg)
+
+| Metric | Result | Context |
+| --- | ---: | --- |
+| Test accuracy | 28.81% | Saved CIFAR-10 evaluation |
+| Test loss | 1.9197 | Three training epochs |
+| Model type | Dense ANN | No convolution layer in current code |
+
+The current notebook has a flattened dense ANN, not a CNN. It trains on 10,000 images for three epochs.
+<!-- verified-results-end -->

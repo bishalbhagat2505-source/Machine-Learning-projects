@@ -16,3 +16,17 @@ Classify small CIFAR-10 images with a basic CNN.
 ## Note
 
 This is a learning exercise. Check data quality and model results before using them for real decisions.
+
+<!-- verified-results-start -->
+## Verified results
+
+![Results summary](Images/results_summary.svg)
+
+| Metric | Result | Context |
+| --- | ---: | --- |
+| ANN test accuracy | 34.00% | 10,000 test images |
+| CNN test accuracy | 49.29% | Saved evaluation output |
+| CNN gain | +15.29 pp | Compared with saved ANN report |
+
+The saved test results replace earlier 48.48% and 70.28% notes. These are short runs on training subsets.
+<!-- verified-results-end -->

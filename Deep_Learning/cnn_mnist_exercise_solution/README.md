@@ -16,3 +16,17 @@ Classify handwritten digits with a small neural network.
 ## Note
 
 This is a learning exercise. Check data quality and model results before using them for real decisions.
+
+<!-- verified-results-start -->
+## Verified results
+
+![Results summary](Images/results_summary.svg)
+
+| Metric | Result | Context |
+| --- | ---: | --- |
+| ANN test accuracy | 93.38% | Test loss: 0.2337 |
+| CNN test accuracy | 97.04% | Test loss: 0.0987 |
+| CNN gain | +3.66 pp | On the saved test split |
+
+The CNN is stronger on this saved test evaluation; these scores apply to MNIST.
+<!-- verified-results-end -->
