@@ -16,3 +16,17 @@ Explore customer churn records and build a simple model.
 ## Note
 
 This is a learning exercise. Check data quality and model results before using them for real decisions.
+
+<!-- verified-results-start -->
+## Verified results
+
+![Results summary](Images/results_summary.svg)
+
+| Metric | Result | Context |
+| --- | ---: | --- |
+| Test accuracy | 78.18% | 1,407 customers |
+| Churn recall | 55% | Class 1 · 374 churners |
+| Churn F1 | 0.57 | Class 1 |
+
+The model misses about 45% of churners on this split. Use recall and F1 alongside accuracy.
+<!-- verified-results-end -->

@@ -16,3 +16,17 @@ Predict customer churn with a simple classification workflow.
 ## Note
 
 This is a learning exercise. Check data quality and model results before using them for real decisions.
+
+<!-- verified-results-start -->
+## Verified results
+
+![Results summary](Images/results_summary.svg)
+
+| Metric | Result | Context |
+| --- | ---: | --- |
+| Test accuracy | 79.13% | 1,409 customers |
+| Churn recall | 55% | Class 1 · 386 churners |
+| Churn F1 | 0.59 | Class 1 |
+
+The model misses about 45% of churners. Check class balance and recall before making retention decisions.
+<!-- verified-results-end -->

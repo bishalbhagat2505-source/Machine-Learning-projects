@@ -16,3 +16,17 @@ Practice a passenger survival classification problem.
 ## Note
 
 This is a learning exercise. Check data quality and model results before using them for real decisions.
+
+<!-- verified-results-start -->
+## Verified results
+
+![Results summary](Images/results_summary.svg)
+
+| Metric | Result | Context |
+| --- | ---: | --- |
+| Test accuracy | 80.45% | 179 test passengers |
+| Survival recall | 73% | Class 1 |
+| Survival F1 | 0.76 | Class 1 |
+
+A small historical dataset and a single split do not show performance on other populations.
+<!-- verified-results-end -->
