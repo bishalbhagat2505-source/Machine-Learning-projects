@@ -1,11 +1,18 @@
-# Machine Learning Projects
+# Machine Learning and Deep Learning Projects
 
-This repository holds my machine-learning practice notebooks.
+Beginner-friendly notebooks covering classic machine learning, neural networks, and image classification. Each project includes a notebook, a short README, and a saved-results figure.
 
-## Folders
+## Project areas
 
-- Machine_Learning: regression and classification projects
-- Deep_Learning: neural-network and image-classification exercises
-- NLP: a text and word-embedding notebook
+- [Machine Learning projects](Machine_Learning/README.md): classification, regression, model evaluation, and feature preparation.
+- [Deep Learning projects](Deep_Learning/README.md): introductory neural networks and image-classification exercises.
+- [NLP project](NLP/README.md): supervised word embeddings.
 
-Each project folder has a README with a short note about its notebook and data. Install the packages in requirements.txt before running a notebook. Run cells from top to bottom and check the paths match your project folder.
+## Running a notebook
+
+1. Clone or download this repository.
+2. Install the project dependencies from `requirements.txt`.
+3. Open the selected notebook in Jupyter.
+4. Run the cells from top to bottom and confirm any dataset paths match your local folder.
+
+Some notebooks download public datasets on first run. Results and figures reflect the saved runs; they are not guarantees of performance on new data. See each project README for its measured results and limitations.
