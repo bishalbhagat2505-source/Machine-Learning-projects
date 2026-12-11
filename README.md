@@ -2,6 +2,11 @@
 
 Beginner-friendly notebooks covering classic machine learning, neural networks, and image classification. Each project includes a notebook, a short README, and a saved-results figure.
 
+## Guides
+
+- [Machine Learning Project Guide (PDF)](docs/Machine_Learning_Project_Guide.pdf): workflow, metrics, project results, limitations, and interview Q&A.
+- [Deep Learning Project Guide (PDF)](docs/Deep_Learning_Project_Guide.pdf): neural-network workflows, image-model results, limitations, and interview Q&A.
+
 ## Project areas
 
 - [Machine Learning projects](Machine_Learning/README.md): classification, regression, model evaluation, and feature preparation.
